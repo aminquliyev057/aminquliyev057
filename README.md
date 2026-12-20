@@ -4,7 +4,7 @@
 
 ### Penetration Tester | Offensive Security
 
-Just a tech guy
+...
 
 </div>
 
