@@ -2,10 +2,9 @@
 
 # Amin Guliyev
 
-### Penetration Tester | Offensive Security
+### Pentester | Offensive Security
 
-...
-
+3rd-year InfoSec student at UNEC currently specializing in web app security.
 </div>
 
 ---
